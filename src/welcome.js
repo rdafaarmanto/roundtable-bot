@@ -18,16 +18,13 @@ const MAX_WELCOME_MSG_PER_MINUTE = 10;
 const WINDOW_MS = 60_000;
 const recentWelcomes = [];
 
-const IMAGE_NAME = "welcome-message.png";
+const IMAGE_NAME = "welcome-message.png" ?? "";
 const IMAGE_PATH = fileURLToPath(
   new URL(`./images/${IMAGE_NAME}`, import.meta.url),
 );
 
-const WELCOME_TEXT = [
-  "Hi {user}!, selamat datang di komunitas Roundtable. Disini kamu bisa membahas tentang berbagai genre game dari Soulslike, MOBA, Roblox, Gacha Games, dan masih banyak lagi. Disini kami juga menyediakan tempat untuk diskusi kpop, anime, film, atau sekedar hanya ingin ngobrol tentang keseharian!",
-  "Jangan lupa untuk sempatkan baca aturan-aturan yang berlaku di komunitas yang tersedia di channel {rules} dan pilih roles di **Channels & Roles** kalau terlewat.",
-  "Feel free to join and enjoy your stay!",
-];
+// Tulis pesan welcome mu disini
+const WELCOME_TEXT = "";
 
 const withinRateCap = () => {
   const now = Date.now();
