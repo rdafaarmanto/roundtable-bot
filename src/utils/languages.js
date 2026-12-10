@@ -1,0 +1,26 @@
+export const LANGUAGES = [
+  { code: "id", name: "Indonesia" },
+  { code: "en", name: "Inggris" },
+  { code: "us", name: "Inggris (US)" },
+  { code: "ja", name: "Jepang" },
+  { code: "kr", name: "Korea Selatan" },
+  { code: "zh", name: "Mandarin" },
+  { code: "ru", name: "Russia" },
+  { code: "la", name: "Latin" },
+  { code: "ph", name: "Tagalog" },
+  { code: "es", name: "Spanyol" },
+  { code: "fr", name: "Prancis" },
+  { code: "de", name: "Jerman" },
+  { code: "pt", name: "Portugis" },
+  { code: "ru", name: "Rusia" },
+  { code: "ar", name: "Arab" },
+  { code: "th", name: "Thai" },
+  { code: "vi", name: "Vietnam" },
+  { code: "ms", name: "Melayu" },
+  { code: "tr", name: "Turki" },
+  { code: "it", name: "Italia" },
+  { code: "hi", name: "Hindi" },
+  { code: "nl", name: "Belanda" },
+];
+
+export const findLanguage = code => LANGUAGES.find(language => language.code === code) ?? null;
